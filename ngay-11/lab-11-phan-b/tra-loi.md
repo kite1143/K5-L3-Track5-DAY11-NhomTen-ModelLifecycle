@@ -6,10 +6,10 @@
 
 | Câu | H0 | H1 | α | Một phía hay hai phía |
 |---|---|---|---|---|
-| PSI tháng t | … | … | … | … |
-| Đặc trưng × tháng | … | … | … | … |
-| Tỷ lệ duyệt theo thời gian | … | … | … | … |
-| DI giới tính tháng t | … | … | … | … |
+| PSI tháng t | Phân phối đặc trưng đầu vào tháng t giống tập huấn luyện (không trôi, PSI chỉ do nhiễu lấy mẫu) | Ít nhất một đặc trưng tháng t trôi khỏi tập huấn luyện (PSI lớn hơn phân phối không) | 0.05 | Một phía (phía phải) |
+| Đặc trưng × tháng | Phân phối đặc trưng ở ô (đặc trưng, tháng) giống tập tham chiếu (không trôi) | Phân phối đặc trưng ở ô đó khác tập tham chiếu (thống kê χ² lớn) | 0.05 | Một phía (phía phải) |
+| Tỷ lệ duyệt theo thời gian | Tỷ lệ đề xuất duyệt ổn định quanh mức nền kiểm định, không có điểm dịch chuyển | Tỷ lệ đề xuất duyệt dịch chuyển tăng hoặc giảm so với mức nền | 0.05 | Hai phía |
+| DI giới tính tháng t | Tỷ lệ đề xuất duyệt của nữ không thấp hơn nam (DI ≥ 0.80, không có tác động bất lợi) | Tỷ lệ đề xuất duyệt của nữ thấp hơn mức ngưỡng công bằng (DI < 0.80) | 0.05 | Hai phía (KTC 95%) |
 
 ## 1 · PSI dưới H0
 
