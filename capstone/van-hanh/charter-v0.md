@@ -111,12 +111,8 @@
 
 ## Vòng đời mô hình
 
-Điền ở Ngày 11.
-
-> Thay dòng "Điền ở Ngày 11." bằng các ý dưới đây, mỗi ý một gạch đầu dòng, không để lại "…":
->
-> - Các cổng phê duyệt của hệ thống cấp 3, ai ký từng cổng: <link capstone/khung-ai/ma-tran-kiem-soat.csv>
-> - Sổ đăng ký mô hình, nhật ký quyết định, nhật ký thay đổi: ai giữ, giữ bao lâu, ai được xem: <...>
-> - Bốn chỉ số giám sát, ngưỡng cảnh báo và ngưỡng dừng, ai nhận cảnh báo: <...>
-> - Ai được đảo một quyết định, ai được dừng mô hình, trong bao lâu: <...>
-> - Thay đổi nào phải qua lại cổng (mô hình, ngưỡng, dữ liệu nguồn), và tiêu chí huấn luyện lại, ngừng dùng: <...>
+- Các cổng phê duyệt của hệ thống cấp 3, ai ký từng cổng: G1 Duyệt thiết kế do Trưởng phòng Rủi ro AI ký; G2 Duyệt dữ liệu do Giám đốc Vận hành (Chủ dữ liệu) ký, DPO đồng duyệt khi có dữ liệu cá nhân; G3 Kiểm định độc lập do Trưởng Nhóm Kiểm định mô hình ký; G4 Duyệt triển khai do Ủy ban Quản trị AI ký; G5 Rà soát sau triển khai do Trưởng phòng Rủi ro AI ký, ít nhất 12 tháng một lần và khi chạm ngưỡng dừng. Người xây không tự duyệt. Bằng chứng từng cổng: [ma trận kiểm soát](../khung-ai/ma-tran-kiem-soat.csv).
+- Sổ đăng ký mô hình, nhật ký quyết định, nhật ký thay đổi: ai giữ, giữ bao lâu, ai được xem: Chủ hệ thống (Trưởng phòng Tuyển dụng tài xế) chịu trách nhiệm cả ba, không ghi đè bản đã ghi. Sổ đăng ký và nhật ký thay đổi giữ suốt thời gian mô hình còn dùng và thêm 24 tháng sau khi ngừng; nhật ký quyết định giữ 24 tháng kể từ ngày quyết định, hoặc đến khi khiếu nại đóng nếu lâu hơn. Được xem: Chủ hệ thống, Trưởng phòng Rủi ro AI, Nhóm Kiểm định, Kiểm toán nội bộ; DPO được xem phần có dữ liệu cá nhân; nhân viên tuyển dụng chỉ xem hồ sơ mình xử lý.
+- Bốn chỉ số giám sát, ngưỡng cảnh báo và ngưỡng dừng, ai nhận cảnh báo: PSI đầu vào: cảnh báo 0.10, dừng 0.25 (Chủ hệ thống, Trưởng phòng Rủi ro AI). Tỷ lệ khớp với quyết định của nhân viên: cảnh báo 0.65, dừng 0.60 (Chủ hệ thống, Trưởng phòng Rủi ro AI). DI giới tính: cảnh báo 0.85, dừng 0.80 (Trưởng phòng Rủi ro AI, Ủy ban Quản trị AI). Lệch tỷ lệ duyệt so với lúc kiểm định: cảnh báo 0.08, dừng 0.12 (Chủ hệ thống, Trưởng phòng Rủi ro AI). Đo hằng tháng; thêm kiểm tra mỗi ngày rằng ngưỡng duyệt đang chạy đúng bằng ngưỡng trong sổ đăng ký.
+- Ai được đảo một quyết định, ai được dừng mô hình, trong bao lâu: Nhân viên tuyển dụng quyết định cuối và được đảo đề xuất của mô hình, có ghi lý do. Chủ hệ thống, Trưởng phòng Rủi ro AI hoặc Ủy ban Quản trị AI được dừng mô hình; phải dừng hoặc khôi phục trong vòng 24 giờ kể từ khi chạm ngưỡng dừng, trong thời gian đó xét hồ sơ thủ công.
+- Thay đổi nào phải qua lại cổng (mô hình, ngưỡng, dữ liệu nguồn), và tiêu chí huấn luyện lại, ngừng dùng: Đổi trọng số, đặc trưng hoặc code tính đặc trưng đi lại từ G2. Đổi ngưỡng duyệt cần Ủy ban Quản trị AI duyệt trước khi áp dụng (G4). Đổi dữ liệu nguồn (bộ đề, mẫu đơn, cách tính một trường) phải báo Chủ hệ thống và ghi nhật ký thay đổi trước khi áp dụng, Trưởng phòng Rủi ro AI quyết định có đi lại G2 hay G3. Huấn luyện lại khi trôi kéo dài quá 2 tháng, đã rõ nguyên nhân và có đủ nhãn mới. Ngừng dùng khi mục đích không còn, dữ liệu không còn được phép dùng, hoặc không đưa được chỉ số về trong ngưỡng.
