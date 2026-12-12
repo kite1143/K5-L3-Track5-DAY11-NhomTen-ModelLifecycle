@@ -10,9 +10,9 @@
 
 ## 2. Sáu tháng giám sát
 
-- Tháng đầu tiên chạm ngưỡng dừng, và chỉ số nào: …
-- Tháng 4: nguyên nhân tìm thấy trong nhật ký thay đổi (ghi mã TD-..): …
-- Tháng 5: nhóm nào bị ảnh hưởng, con số nào cho thấy: …
+- Tháng đầu tiên chạm ngưỡng dừng, và chỉ số nào: `T4`, ba chỉ số cùng chạm ngưỡng dừng: `PSI_DAU_VAO` `1.29` (dừng `0.25`), `TY_LE_KHOP` `0.57` (dừng `0.60`), `LECH_TY_LE_DUYET` `0.32` (dừng `0.12`).
+- Tháng 4: nguyên nhân tìm thấy trong nhật ký thay đổi (ghi mã TD-..): `TD-03`: Phòng Đào tạo đổi bài kiểm tra sang đề B mà không báo chủ mô hình. PSI điểm bài kiểm tra lên `1.29`, tỷ lệ đề xuất duyệt lên `0.87`; `TD-04` ở tháng 5 quy đổi điểm về thang đề A và PSI điểm thi về `0.00`.
+- Tháng 5: nhóm nào bị ảnh hưởng, con số nào cho thấy: Ứng viên nữ, sau `TD-05` (hợp tác với Hội Nữ lái xe). Số hồ sơ nữ tăng từ `108` lên `283`; `77%` có từ 2 năm kinh nghiệm trở xuống (nam `20%`); tỷ lệ đề xuất duyệt nữ `0.47`, nam `0.56`; DI `0.83`, chạm ngưỡng cảnh báo `0.85`.
 
 ## 3. Điều tra tháng 6
 
@@ -31,15 +31,15 @@
 
 ## 5. Đề xuất cho Ủy ban
 
-- Đề xuất (TIEP_TUC, TIEP_TUC_CO_DIEU_KIEN, TAM_DUNG hoặc KHOI_PHUC): …
-- Ba việc phải làm, mỗi việc có người chịu và hạn: …
+- Đề xuất (TIEP_TUC, TIEP_TUC_CO_DIEU_KIEN, TAM_DUNG hoặc KHOI_PHUC): KHOI_PHUC
+- Ba việc phải làm, mỗi việc có người chịu và hạn: (1) `CHU_HT`: khôi phục ngưỡng `0.50` trong 24 giờ, khóa quyền sửa ngưỡng và ghi sự cố vào nhật ký thay đổi. (2) `CHU_HT` cùng `VH`: xét lại thủ công `84` hồ sơ tháng 6 bị đề xuất khác đi, trả lời ứng viên trong 5 ngày làm việc; `RR_AI` kiểm kết quả. (3) `RR_AI` giao `KD`: trong 30 ngày đánh giá lại công bằng cho nhóm nữ mới vào nghề (DI `0.62`) và hiệu lực của điểm đề B đã quy đổi, trình `UB_AI`.
 
 ## 6. Đối chiếu ca thật
 
 > Đọc `ngay-11/ca-that.md` và nguồn gốc trong đó. Số lấy từ văn bản gốc (lệnh SEC, báo cáo NYDFS, SR 11-7), không lấy từ báo chí.
 
-- Knight Capital: loại sự cố theo mã của lab, và tháng DriverFast giống nhất: …
-- Knight Capital: số email cảnh báo gửi trước giờ mở cửa, và vì sao không ai dừng hệ thống: …
-- Apple Card: số hồ sơ NYDFS phân tích, và kết luận (VI_PHAM hoặc KHONG_VI_PHAM): …
-- SR 11-7: ba thành phần của thẩm định mô hình: …
-- SR 11-7: chỉ số nào trong `nguong.csv` đóng vai phân tích kết quả, và giới hạn của nó khi nhãn về muộn: …
+- Knight Capital: loại sự cố theo mã của lab, và tháng DriverFast giống nhất: `THAY_DOI_KHONG_DUYET`, giống `T6` nhất: hệ thống chạy sai vì thay đổi cấu hình, code không được kiểm soát, không phải vì dữ liệu trôi. Khác ở chỗ Knight là lỗi triển khai (sót một máy chủ), còn `T6` là ngưỡng bị đổi không qua phê duyệt.
+- Knight Capital: số email cảnh báo gửi trước giờ mở cửa, và vì sao không ai dừng hệ thống: `97` email "Power Peg disabled" gửi trước 9:30. Không ai dừng vì các email này không được thiết kế làm cảnh báo hệ thống và người nhận thường không đọc; không có người được giao và hành động định trước.
+- Apple Card: số hồ sơ NYDFS phân tích, và kết luận (VI_PHAM hoặc KHONG_VI_PHAM): Gần `400,000` người nộp đơn ở New York; `KHONG_VI_PHAM` (NYDFS không thấy bằng chứng phân biệt đối xử cố ý hay tác động bất cân xứng trái luật).
+- SR 11-7: ba thành phần của thẩm định mô hình: (1) đánh giá tính vững về khái niệm, gồm bằng chứng khi phát triển; (2) giám sát liên tục, gồm kiểm tra quy trình và so chuẩn (benchmarking); (3) phân tích kết quả, gồm kiểm định ngược (back-testing).
+- SR 11-7: chỉ số nào trong `nguong.csv` đóng vai phân tích kết quả, và giới hạn của nó khi nhãn về muộn: `TY_LE_KHOP` gần nhất, nhưng nó so đề xuất với quyết định của nhân viên, không phải kết quả thật (tài xế lái có an toàn không), và nhân viên có thể theo máy. Nhãn thật về muộn và chỉ có cho người được nhận, nên chỉ số này chỉ là cảnh báo sớm, không thay được back-testing khi đã đủ nhãn.
