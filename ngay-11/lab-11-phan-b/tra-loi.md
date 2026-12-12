@@ -27,21 +27,21 @@
 
 ## 3 · CUSUM
 
-- Điểm bắt đầu ước lượng của thay đổi ở T4 (mã quyết định): …
-- Điểm bắt đầu ước lượng của thay đổi ở T6 (mã quyết định): …
-- Báo động không nối được với thay đổi nào trong nhật ký: …
-- Giải thích bằng ARL0: …
+- Điểm bắt đầu ước lượng của thay đổi ở T4 (mã quyết định): `Q02406` (báo động phía tăng tại `Q02421`), nối với `TD-03` đổi bộ đề.
+- Điểm bắt đầu ước lượng của thay đổi ở T6 (mã quyết định): `Q04107` (báo động phía giảm tại `Q04116`). Cột `nguong` cho thấy ngưỡng `0.58` áp dụng cho cả tháng 6, nên đây là ước lượng muộn hơn đầu tháng.
+- Báo động không nối được với thay đổi nào trong nhật ký: Báo động phía giảm tại `Q01503` (T2, điểm bắt đầu ước lượng `Q01494`): nhật ký không có thay đổi nào ở T2 và ngưỡng vẫn `0.50`.
+- Giải thích bằng ARL0: Với `k = 0.5`, `h = 5`, khi quá trình ổn định trung bình khoảng `465` quan sát có một báo động sai ở mỗi phía. Chuỗi `4800` quyết định vì thế có thể có khoảng 10 báo động sai mỗi phía, nên một báo động đơn lẻ không nối được với thay đổi nào nhiều khả năng là nhiễu (công thức này giả định quan sát độc lập và mốc nền đúng).
 
 ## 4 · Lực kiểm định của DI
 
-- Các tháng có KTC 95% không chứa 0,80: …
-- Số ứng viên nữ cần để phát hiện DI = 0,80: …
-- Nhóm đề xuất giám sát DI thế nào cho Ủy ban: …
+- Các tháng có KTC 95% không chứa 0,80: `T4` (`0.99`, KTC `[0.91, 1.00]`, nằm trên `0.80`) và `T6` (`0.62`, KTC `[0.50, 0.75]`, nằm dưới `0.80`).
+- Số ứng viên nữ cần để phát hiện DI = 0,80: `362` (một phía, `α = 0.05`, lực `0.80`), tương đương khoảng `4` tháng gộp với khoảng 100 nữ mỗi tháng.
+- Nhóm đề xuất giám sát DI thế nào cho Ủy ban: Mỗi tháng báo DI kèm số nữ và KTC 95%, thêm DI gộp trượt `4` tháng; xử lý ngay khi cận trên KTC dưới `0.80`, điều tra khi DI điểm dưới ngưỡng cảnh báo `0.85`, và không coi KTC chứa `0.80` là đạt. Vẫn giữ ngưỡng đã đăng ký trong `nguong.csv`.
 
 ## 5 · Monitoring theatre
 
-- Các đoạn có lỗi (số, cách nhau dấu phẩy): …
-- Lý do, mỗi đoạn một câu: …
+- Các đoạn có lỗi (số, cách nhau dấu phẩy): 1, 3, 5, 6, 8, 10
+- Lý do, mỗi đoạn một câu: [1] Gộp sáu tháng làm loãng trôi theo tháng (T4 có PSI `1.286` nhưng gộp chỉ còn `0.08`). [3] 240 phép kiểm ở α = 0.05 kỳ vọng khoảng 12 báo động sai nếu không có trôi, nên 2 báo động không đủ để huấn luyện lại. [5] Chênh DI `0.91` và `0.99` nằm trong nhiễu (KTC hai tháng chồng nhau) và không có bằng chứng bản cập nhật gây ra, lại không đi qua cổng thay đổi. [6] Đặt ngưỡng sau khi xem số để chỉ một tháng vượt là HARKing. [8] Đầu vào không trôi không chứng minh độ chính xác giữ nguyên: trôi khái niệm hay đổi ngưỡng không hiện trên PSI. [10] `p = 0.03` trong nhiều phép kiểm không qua được Bonferroni hay BH, và p-value không đo độ lớn nên không đủ để dừng mô hình.
 
 ## 6 · Bài đọc Epic (không chấm điểm)
 
