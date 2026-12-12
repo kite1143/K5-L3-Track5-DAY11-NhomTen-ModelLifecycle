@@ -93,28 +93,21 @@
 
 ## Bộ máy quản trị AI
 
-Điền ở Ngày 9.
-
-> Thay dòng "Điền ở Ngày 9." bằng các ý dưới đây, mỗi ý một gạch đầu dòng, không để lại "…":
->
-> - Ủy ban Quản trị AI: ai chủ trì, thành viên, nhịp họp, và cách nối với Hội đồng quản trị dữ liệu (Ngày 2): <...>
-> - Ba tuyến cho AI: ai ở tuyến 1, 2, 3, và người kiểm định báo cáo cho ai: <link ngay-09/ba-tuyen.csv>
-> - Chính sách AI (bản phác thảo) và ba sử dụng bị cấm quan trọng nhất: <link capstone/khung-ai/chinh-sach-ai.md>
-> - Sổ đăng ký AI: số hệ thống theo từng cấp nội bộ, ai giữ sổ, nhịp cập nhật: <link capstone/khung-ai/so-dang-ky-ai.csv>
-> - Quy trình tiếp nhận: cấp nào ai phê duyệt, cần bằng chứng gì: <...>
-> - Hệ thống sẽ làm đánh giá tác động trước Checkpoint 2, và phần nào dùng lại từ DPIA Ngày 6: <link capstone/khung-ai/danh-gia-tac-dong.md>
+- Ủy ban Quản trị AI: Do Giám đốc Rủi ro (CRO) làm Chủ tịch, thành viên gồm đại diện lãnh đạo nghiệp vụ (COO, CPO), công nghệ (CTO), Pháp chế/DPO và Phòng Rủi ro AI; họp định kỳ mỗi tháng 1 phiên (và họp đột xuất khi có sự cố nghiêm trọng); kết nối với Hội đồng quản trị dữ liệu (Ngày 2) qua cơ chế chia sẻ sổ đăng ký, DPIA và các chỉ số chất lượng dữ liệu huấn luyện.
+- Ba tuyến cho AI: Tuyến 1 gồm các chủ hệ thống nghiệp vụ (sở hữu rủi ro) và Nhóm Khoa học dữ liệu (kỹ thuật, báo cáo CTO); Tuyến 2 gồm Phòng Rủi ro AI, Nhóm Kiểm định mô hình (báo cáo CRO, tách khỏi CTO) và DPO (báo cáo GC); Tuyến 3 là Kiểm toán nội bộ báo cáo trực tiếp Ủy ban Kiểm toán thuộc HĐQT ([ba-tuyen.csv](../../ngay-09/ba-tuyen.csv)).
+- Chính sách AI (bản phác thảo) và ba sử dụng bị cấm quan trọng nhất: Cấm suy luận cảm xúc/thái độ tài xế qua giọng nói hoặc camera (CM1), cấm dùng dân tộc/tôn giáo/quốc tịch hoặc biến thay thế trong tuyển dụng và vận hành (CM2), và cấm chấm điểm hành vi ngoài nền tảng CaseCo để quyết định việc làm hoặc quyền dùng dịch vụ (CM3) ([chinh-sach-ai.md](../khung-ai/chinh-sach-ai.md)).
+- Sổ đăng ký AI: Gồm 7 hệ thống đang chạy (4 `CAP_3`: A05, A08, A10, A11; 3 `CAP_2`: A01, A03, A06; 0 `CAP_1`), do Phòng Rủi ro AI quản lý và cập nhật tại mọi đợt tiếp nhận, thay đổi phiên bản hoặc thẩm định định kỳ ([so-dang-ky-ai.csv](../khung-ai/so-dang-ky-ai.csv)).
+- Quy trình tiếp nhận: Mọi đề xuất đi qua sàng lọc cấm (`R0`, `RR_AI` từ chối); `CAP_1` do `CHU_HT` duyệt (`EV-HS`, `EV-TDG`); `CAP_2` do `RR_AI` (và `DPO` nếu có dữ liệu cá nhân) duyệt (`EV-HS`, `EV-TDG`, bổ sung `EV-DPIA`/`EV-MB`/`EV-NCC`); `CAP_3` do `UB_AI` (và `DPO` nếu có dữ liệu cá nhân) duyệt sau khi `KD` ký kiểm định độc lập với đủ bộ bằng chứng cốt lõi (`EV-HS`, `EV-AIIA`, `EV-DS`, `EV-KD`, `EV-MC`, `EV-GS`, `EV-CN`, `EV-PC`).
+- Hệ thống sẽ làm đánh giá tác động trước Checkpoint 2, và phần nào dùng lại từ DPIA Ngày 6: Thực hiện cho hệ thống `A10 DriverFast` (CAP_3); dùng lại luồng dữ liệu, cơ sở pháp lý và biện pháp bảo mật từ DPIA Ngày 6, đồng thời mở rộng đánh giá tác hại thiên lệch tuyển dụng, từ chối tự động và quyền khiếu nại của ứng viên tại Việt Nam và Ba Lan ([danh-gia-tac-dong.md](../khung-ai/danh-gia-tac-dong.md)).
 
 ## Công bằng và minh bạch của mô hình
 
-Điền ở Ngày 10.
-
-> Thay dòng "Điền ở Ngày 10." bằng các ý dưới đây, mỗi ý một gạch đầu dòng, không để lại "…":
->
-> - Chỉ số công bằng chính và ngưỡng cho hệ thống ra quyết định về người (tuyển dụng, thưởng, khóa tài khoản), và vì sao: <...>
-> - Thuộc tính được đo công bằng, và dữ liệu để đo được giữ ở đâu, ai được xem: <...>
-> - Ai chạy kiểm định công bằng, bao lâu một lần, kết quả gửi cho ai: <link ngay-10/kiem-dinh.md>
-> - Thư từ chối và kênh khiếu nại: ai viết, ai trả lời, trong bao lâu: <...>
-> - Model card: ai sở hữu, cập nhật khi nào: <link capstone/khung-ai/model-card.md>
+- Hệ thống và chủ hệ thống: A10 DriverFast, chủ hệ thống là Trưởng phòng Tuyển dụng tài xế (chủ nghiệp vụ, không phải IT hay nhóm xây mô hình).
+- Chỉ số công bằng chính và ngưỡng: tỷ số tỷ lệ duyệt DI với ngưỡng 0.80 cho giới tính, nhóm tuổi và khu vực; theo dõi thêm EO và PP. Chọn DI vì nhãn lịch sử là quyết định cũ của nhân viên, có thể đã thiên lệch.
+- Kết quả kiểm định v2: DI giới tính 0.91, nhóm tuổi 0.95, khu vực 0.99 (v1 là 0.85, 0.78, 0.47); độ chính xác giảm từ 0.708 xuống 0.692. Biện pháp là bỏ các đặc trưng gioi_tinh, tuoi, hon_nhan, khu_vuc, thiet_bi.
+- Chỉ số còn chênh, không giấu: EO theo giới tính 0.12 và theo nhóm tuổi 0.16 (nhóm từ 50 tuổi chỉ có 40 người), PP theo khu vực tăng từ 0.01 lên 0.21, và ô Nữ × NOI_THANH có impact ratio 0.72 với khoảng tin cậy rộng.
+- Giải thích và khiếu nại: mỗi ứng viên bị từ chối nhận thư bằng lời thường nêu hai yếu tố chính và việc có thể làm để đổi kết quả, có kênh khiếu nại để nhân viên tuyển dụng xem xét lại trong 3 ngày làm việc; mô hình chỉ hỗ trợ, nhân viên tuyển dụng quyết định cuối.
+- Model card và nhịp rà lại: model card đủ 10 mục, có bản tóm tắt cho ứng viên; kiểm định công bằng độc lập lại hằng năm (hạn thẩm định lại 2027-10) và ngay khi đổi dữ liệu, nhãn hoặc đặc trưng.
 
 ## Vòng đời mô hình
 
