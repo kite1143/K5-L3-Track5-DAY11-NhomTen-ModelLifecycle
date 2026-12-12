@@ -30,8 +30,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @kite1143
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Chạy `check_setup.py` và điền `TEAM.md`; hoàn thiện Chu trình 1 (`cong-phe-duyet.csv`) và Chu trình 3 (`nguong.csv`); huấn luyện `DriverFast 2.0`, đăng ký sổ mô hình (`so-mo-hinh.json`), chạy giám sát & áp ngưỡng (`theo_doi.py`, `ap_nguong.py`), điều tra tháng 6 (`tai_hien.py`) và viết Mục 1, 3, 4 trong `bao-cao-vong-doi.md`; điền 8 kiểm soát trong `ma-tran-kiem-soat.csv`; đăng ký trước Mục 0 Phần B (commit riêng) và điền Mục 1, 2 (PSI dưới H0, đa kiểm định); chạy `nang_cao.py` và điền Mục 1, 2 Phần C (CBPE, Conformal); kiểm tra tổng `labkit`.
+- Điều học được: Kiểm định trước triển khai có hạn dùng và chỉ mô tả thế giới lúc huấn luyện; một sự cố nghiêm trọng như tự ý đổi ngưỡng `0.50` sang `0.58` ở tháng 6 không hiện trên biểu đồ PSI đầu vào mà chỉ lộ ra khi đối chiếu vết kiểm toán (`tai_hien.py`) hoặc chặn từ đầu bằng ký số cấu hình; đồng thời quy tắc kinh nghiệm PSI `0.10` rất lỏng so với phân phối không ở `n = 800` (`p99 = 0.019`) và cần hiệu chỉnh đa kiểm định (Bonferroni/BH) để tránh báo động sai.
 
 ### @PhiHoangNamRaymond
 
