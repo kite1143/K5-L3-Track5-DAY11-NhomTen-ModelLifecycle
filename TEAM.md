@@ -35,5 +35,5 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @PhiHoangNamRaymond
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Với sự hỗ trợ của trợ lý AI (Claude): hoàn thiện Chu trình 2 (`tai-hien.csv`); nhật ký giám sát sáu tháng (Lab 11 Bước 3); Mục 2, 5, 6 của `bao-cao-vong-doi.md` và ba câu trong `lab-11.md`; mục “Vòng đời mô hình” trong Charter; chạy `kiem_dinh.py`, điền Mục 3, 4, 5 Phần B; thử sửa file chữ ký và điền Mục 3, 4 Phần C.
+- Điều học được: Muốn tái hiện một quyết định cũ phải lấy đúng mô hình, đầu vào, code đặc trưng, ngưỡng và người quyết định tại thời điểm đó. Tháng 6 cho thấy biểu đồ trôi đầu vào không đủ: PSI gần như tháng 5 nhưng ngưỡng bị đổi từ `0.50` sang `0.58`, làm `84` hồ sơ đổi đề xuất; nên chặn bằng cấu hình có chữ ký trước khi chạy, thay vì chờ chỉ số giám sát báo.
